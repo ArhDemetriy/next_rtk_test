@@ -74,6 +74,10 @@ export default function Home() {
           <Image aria-hidden src="/vercel.svg" alt="Vercel icon" width={16} height={16} />
           Counter
         </Link>
+        <Link className="flex items-center gap-2 hover:underline hover:underline-offset-4" href="/fitHub">
+          <Image aria-hidden src="/vercel.svg" alt="Vercel icon" width={16} height={16} />
+          FitHub
+        </Link>
       </footer>
     </div>
   );
