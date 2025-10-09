@@ -2,15 +2,74 @@
 @import 'tw-animate-css';
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Base colors */
+  --background: #232829;
+  --foreground: #ffffff;
+
+  /* Background colors */
+  --bg-primary: #232829;
+  --bg-secondary: #313637;
+  --bg-tertiary: #2d3233;
+
+  /* Accent colors */
+  --accent-primary: #fdb056;
+  --accent-success: #81fe95;
+  --accent-error: #fd5656;
+  --accent-warning: #ffbb00;
+  --accent-urgent: #ff4e4e;
+
+  /* Text colors */
+  --text-primary: #ffffff;
+  --text-secondary: #dcdcdc;
+  --text-tertiary: #919191;
+  --text-quaternary: #9b9b9b;
+  --text-gray: #cdcdcd;
+
+  /* Border colors */
+  --border-primary: #484d4e;
+  --border-accent: #81fe95;
+
+  /* Special colors */
+  --special-green: #1d5b43;
 }
 
 @theme inline {
+  /* Base colors */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
+  /* Background colors */
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-bg-tertiary: var(--bg-tertiary);
+
+  /* Accent colors */
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-success: var(--accent-success);
+  --color-accent-error: var(--accent-error);
+  --color-accent-warning: var(--accent-warning);
+  --color-accent-urgent: var(--accent-urgent);
+
+  /* Text colors */
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-tertiary: var(--text-tertiary);
+  --color-text-quaternary: var(--text-quaternary);
+  --color-text-gray: var(--text-gray);
+
+  /* Border colors */
+  --color-border-primary: var(--border-primary);
+  --color-border-accent: var(--border-accent);
+
+  /* Special colors */
+  --color-special-green: var(--special-green);
+
+  /* Fonts */
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  /* Breakpoints */
+  --breakpoint-sm: 375px;
 }
 
 @media (prefers-color-scheme: dark) {
