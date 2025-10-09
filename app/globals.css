@@ -70,6 +70,138 @@
 
   /* Breakpoints */
   --breakpoint-sm: 375px;
+
+  /* Typography - Mobile (320px) */
+  --text-xs-mobile: 10px;
+  --text-sm-mobile: 12px;
+  --text-base-mobile: 13px;
+  --text-lg-mobile: 14px;
+  --text-xl-mobile: 16px;
+  --text-2xl-mobile: 18px;
+  --text-3xl-mobile: 22px;
+  --text-4xl-mobile: 28px;
+  --text-5xl-mobile: 30px;
+
+  /* Typography - Tablet (375px) */
+  --text-xs-tablet: 10px;
+  --text-sm-tablet: 12px;
+  --text-base-tablet: 14px;
+  --text-lg-tablet: 16px;
+  --text-xl-tablet: 18px;
+  --text-2xl-tablet: 24px;
+  --text-3xl-tablet: 34px;
+  --text-4xl-tablet: 32px;
+
+  /* Typography - Desktop (1920px) */
+  --text-xs-desktop: 14px;
+  --text-sm-desktop: 16px;
+  --text-base-desktop: 16px;
+  --text-lg-desktop: 20px;
+  --text-xl-desktop: 22px;
+  --text-2xl-desktop: 24px;
+  --text-3xl-desktop: 26px;
+  --text-4xl-desktop: 40px;
+  --text-5xl-desktop: 50px;
+
+  /* Font Weights */
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  /* Line Heights */
+  --leading-tight: 1.1;
+  --leading-normal: 1.2;
+  --leading-relaxed: 1.3;
+
+  /* Letter Spacing */
+  --tracking-tight: 1%;
+  --tracking-normal: 0%;
+  --tracking-wide: 3%;
+}
+
+@theme inline {
+  /* Base colors */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* Background colors */
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-bg-tertiary: var(--bg-tertiary);
+
+  /* Accent colors */
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-success: var(--accent-success);
+  --color-accent-error: var(--accent-error);
+  --color-accent-warning: var(--accent-warning);
+  --color-accent-urgent: var(--accent-urgent);
+
+  /* Text colors */
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-tertiary: var(--text-tertiary);
+  --color-text-quaternary: var(--text-quaternary);
+  --color-text-gray: var(--text-gray);
+
+  /* Border colors */
+  --color-border-primary: var(--border-primary);
+  --color-border-accent: var(--border-accent);
+
+  /* Special colors */
+  --color-special-green: var(--special-green);
+
+  /* Fonts */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Typography - Mobile */
+  --font-size-xs-mobile: var(--text-xs-mobile);
+  --font-size-sm-mobile: var(--text-sm-mobile);
+  --font-size-base-mobile: var(--text-base-mobile);
+  --font-size-lg-mobile: var(--text-lg-mobile);
+  --font-size-xl-mobile: var(--text-xl-mobile);
+  --font-size-2xl-mobile: var(--text-2xl-mobile);
+  --font-size-3xl-mobile: var(--text-3xl-mobile);
+  --font-size-4xl-mobile: var(--text-4xl-mobile);
+  --font-size-5xl-mobile: var(--text-5xl-mobile);
+
+  /* Typography - Tablet */
+  --font-size-xs-tablet: var(--text-xs-tablet);
+  --font-size-sm-tablet: var(--text-sm-tablet);
+  --font-size-base-tablet: var(--text-base-tablet);
+  --font-size-lg-tablet: var(--text-lg-tablet);
+  --font-size-xl-tablet: var(--text-xl-tablet);
+  --font-size-2xl-tablet: var(--text-2xl-tablet);
+  --font-size-3xl-tablet: var(--text-3xl-tablet);
+  --font-size-4xl-tablet: var(--text-4xl-tablet);
+
+  /* Typography - Desktop */
+  --font-size-xs-desktop: var(--text-xs-desktop);
+  --font-size-sm-desktop: var(--text-sm-desktop);
+  --font-size-base-desktop: var(--text-base-desktop);
+  --font-size-lg-desktop: var(--text-lg-desktop);
+  --font-size-xl-desktop: var(--text-xl-desktop);
+  --font-size-2xl-desktop: var(--text-2xl-desktop);
+  --font-size-3xl-desktop: var(--text-3xl-desktop);
+  --font-size-4xl-desktop: var(--text-4xl-desktop);
+  --font-size-5xl-desktop: var(--text-5xl-desktop);
+
+  /* Font Weights */
+  --font-weight-normal: var(--font-normal);
+  --font-weight-medium: var(--font-medium);
+  --font-weight-semibold: var(--font-semibold);
+  --font-weight-bold: var(--font-bold);
+
+  /* Line Heights */
+  --line-height-tight: var(--leading-tight);
+  --line-height-normal: var(--leading-normal);
+  --line-height-relaxed: var(--leading-relaxed);
+
+  /* Letter Spacing */
+  --letter-spacing-tight: var(--tracking-tight);
+  --letter-spacing-normal: var(--tracking-normal);
+  --letter-spacing-wide: var(--tracking-wide);
 }
 
 @media (prefers-color-scheme: dark) {
