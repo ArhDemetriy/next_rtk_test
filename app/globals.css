@@ -2,8 +2,8 @@
 @import 'tw-animate-css';
 
 @theme {
-  --font-sans: var(--font-montserrat-sans, ui-sans-serif), system-ui, sans-serif;
-  --font-serif: var(--font-raleway-serif, ui-serif), serif;
+  --font-sans: var(--font-montserrat-sans, sans-serif);
+  --font-serif: var(--font-raleway-serif, serif);
 
   /* Typography - Mobile (320px) */
   --text-xs-mobile: 10px;
@@ -89,7 +89,7 @@
 
 @layer base {
   body {
-    background: var(--background);
+    background: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
     font-weight: var(--font-normal);
