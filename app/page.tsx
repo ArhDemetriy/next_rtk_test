@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-import { FitHub } from '@/2_features/FitHub';
+import { Offer } from '@/2_features/Offer';
 
 export const metadata: Metadata = {
   title: 'FitHub',
@@ -8,8 +8,8 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <body className='flex flex-col items-center'>
-      <FitHub />
+    <body className="flex w-full flex-col items-center">
+      <Offer />
     </body>
   );
 }
