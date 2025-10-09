@@ -23,8 +23,8 @@
   --text-lg-tablet: 16px;
   --text-xl-tablet: 18px;
   --text-2xl-tablet: 24px;
-  --text-3xl-tablet: 34px;
-  --text-4xl-tablet: 32px;
+  --text-3xl-tablet: 32px;
+  --text-4xl-tablet: 34px;
 
   /* Typography - Desktop (1280px) */
   --text-xs-desktop: 14px;
@@ -63,11 +63,11 @@
   --color-bg-tertiary: #2d3233;
 
   /* Accent colors */
-  --color-accent-primary: #fdb056;
-  --color-accent-success: #81fe95;
-  --color-accent-error: #fd5656;
-  --color-accent-warning: #ffbb00;
-  --color-accent-urgent: #ff4e4e;
+  --color-accent: #fdb056;
+  --color-success: #81fe95;
+  --color-urgent: #fd5656;
+  --color-warning: #ffbb00;
+  --color-error: #ff4e4e;
 
   /* Text colors */
   --color-text-primary: #ffffff;
@@ -78,7 +78,6 @@
 
   /* Border colors */
   --color-border-primary: #484d4e;
-  --color-border-accent: #81fe95;
 
   /* Special colors */
   --color-special-green: #1d5b43;
@@ -98,10 +97,6 @@
   button:not(:disabled),
   [role='button']:not(:disabled) {
     cursor: pointer;
-  }
-
-  body {
-    overflow: hidden;
   }
 
   html,

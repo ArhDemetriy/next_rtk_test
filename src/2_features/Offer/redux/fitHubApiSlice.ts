@@ -1,4 +1,5 @@
 import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react';
+import partition from 'lodash-es/partition';
 
 interface Tariff {
   id: string;
@@ -19,8 +20,13 @@ export const fitHubApiSlice = createApi({
   reducerPath: 'fitHubApi',
   tagTypes: ['FitHub'],
   endpoints: build => ({
-    getTariffs: build.query<Tariff[], void>({
+    getTariffs: build.query<{ best: Tariff[]; regular: Tariff[] }, void, Tariff[]>({
       query: () => '/Test/GetTariffs',
+      transformResponse(baseQueryReturnValue) {
+        const tariffs = baseQueryReturnValue.slice().reverse();
+        const [best, regular] = partition(tariffs, 'is_best');
+        return { best, regular };
+      },
     }),
   }),
 });
