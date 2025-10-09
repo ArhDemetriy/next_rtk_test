@@ -1,75 +1,9 @@
 @import 'tailwindcss';
 @import 'tw-animate-css';
 
-:root {
-  /* Base colors */
-  --background: #232829;
-  --foreground: #ffffff;
-
-  /* Background colors */
-  --bg-primary: #232829;
-  --bg-secondary: #313637;
-  --bg-tertiary: #2d3233;
-
-  /* Accent colors */
-  --accent-primary: #fdb056;
-  --accent-success: #81fe95;
-  --accent-error: #fd5656;
-  --accent-warning: #ffbb00;
-  --accent-urgent: #ff4e4e;
-
-  /* Text colors */
-  --text-primary: #ffffff;
-  --text-secondary: #dcdcdc;
-  --text-tertiary: #919191;
-  --text-quaternary: #9b9b9b;
-  --text-gray: #cdcdcd;
-
-  /* Border colors */
-  --border-primary: #484d4e;
-  --border-accent: #81fe95;
-
-  /* Special colors */
-  --special-green: #1d5b43;
-}
-
-@theme inline {
-  /* Base colors */
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-
-  /* Background colors */
-  --color-bg-primary: var(--bg-primary);
-  --color-bg-secondary: var(--bg-secondary);
-  --color-bg-tertiary: var(--bg-tertiary);
-
-  /* Accent colors */
-  --color-accent-primary: var(--accent-primary);
-  --color-accent-success: var(--accent-success);
-  --color-accent-error: var(--accent-error);
-  --color-accent-warning: var(--accent-warning);
-  --color-accent-urgent: var(--accent-urgent);
-
-  /* Text colors */
-  --color-text-primary: var(--text-primary);
-  --color-text-secondary: var(--text-secondary);
-  --color-text-tertiary: var(--text-tertiary);
-  --color-text-quaternary: var(--text-quaternary);
-  --color-text-gray: var(--text-gray);
-
-  /* Border colors */
-  --color-border-primary: var(--border-primary);
-  --color-border-accent: var(--border-accent);
-
-  /* Special colors */
-  --color-special-green: var(--special-green);
-
-  /* Fonts */
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-
-  /* Breakpoints */
-  --breakpoint-sm: 375px;
+@theme {
+  --font-sans: var(--font-montserrat-sans, ui-sans-serif), system-ui, sans-serif;
+  --font-serif: var(--font-raleway-serif, ui-serif), serif;
 
   /* Typography - Mobile (320px) */
   --text-xs-mobile: 10px;
@@ -92,7 +26,7 @@
   --text-3xl-tablet: 34px;
   --text-4xl-tablet: 32px;
 
-  /* Typography - Desktop (1920px) */
+  /* Typography - Desktop (1280px) */
   --text-xs-desktop: 14px;
   --text-sm-desktop: 16px;
   --text-base-desktop: 16px;
@@ -118,104 +52,47 @@
   --tracking-tight: 1%;
   --tracking-normal: 0%;
   --tracking-wide: 3%;
-}
 
-@theme inline {
   /* Base colors */
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-background: #232829;
+  --color-foreground: #ffffff;
 
   /* Background colors */
-  --color-bg-primary: var(--bg-primary);
-  --color-bg-secondary: var(--bg-secondary);
-  --color-bg-tertiary: var(--bg-tertiary);
+  --color-bg-primary: #232829;
+  --color-bg-secondary: #313637;
+  --color-bg-tertiary: #2d3233;
 
   /* Accent colors */
-  --color-accent-primary: var(--accent-primary);
-  --color-accent-success: var(--accent-success);
-  --color-accent-error: var(--accent-error);
-  --color-accent-warning: var(--accent-warning);
-  --color-accent-urgent: var(--accent-urgent);
+  --color-accent-primary: #fdb056;
+  --color-accent-success: #81fe95;
+  --color-accent-error: #fd5656;
+  --color-accent-warning: #ffbb00;
+  --color-accent-urgent: #ff4e4e;
 
   /* Text colors */
-  --color-text-primary: var(--text-primary);
-  --color-text-secondary: var(--text-secondary);
-  --color-text-tertiary: var(--text-tertiary);
-  --color-text-quaternary: var(--text-quaternary);
-  --color-text-gray: var(--text-gray);
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #dcdcdc;
+  --color-text-tertiary: #919191;
+  --color-text-quaternary: #9b9b9b;
+  --color-text-gray: #cdcdcd;
 
   /* Border colors */
-  --color-border-primary: var(--border-primary);
-  --color-border-accent: var(--border-accent);
+  --color-border-primary: #484d4e;
+  --color-border-accent: #81fe95;
 
   /* Special colors */
-  --color-special-green: var(--special-green);
+  --color-special-green: #1d5b43;
 
-  /* Fonts */
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-
-  /* Typography - Mobile */
-  --font-size-xs-mobile: var(--text-xs-mobile);
-  --font-size-sm-mobile: var(--text-sm-mobile);
-  --font-size-base-mobile: var(--text-base-mobile);
-  --font-size-lg-mobile: var(--text-lg-mobile);
-  --font-size-xl-mobile: var(--text-xl-mobile);
-  --font-size-2xl-mobile: var(--text-2xl-mobile);
-  --font-size-3xl-mobile: var(--text-3xl-mobile);
-  --font-size-4xl-mobile: var(--text-4xl-mobile);
-  --font-size-5xl-mobile: var(--text-5xl-mobile);
-
-  /* Typography - Tablet */
-  --font-size-xs-tablet: var(--text-xs-tablet);
-  --font-size-sm-tablet: var(--text-sm-tablet);
-  --font-size-base-tablet: var(--text-base-tablet);
-  --font-size-lg-tablet: var(--text-lg-tablet);
-  --font-size-xl-tablet: var(--text-xl-tablet);
-  --font-size-2xl-tablet: var(--text-2xl-tablet);
-  --font-size-3xl-tablet: var(--text-3xl-tablet);
-  --font-size-4xl-tablet: var(--text-4xl-tablet);
-
-  /* Typography - Desktop */
-  --font-size-xs-desktop: var(--text-xs-desktop);
-  --font-size-sm-desktop: var(--text-sm-desktop);
-  --font-size-base-desktop: var(--text-base-desktop);
-  --font-size-lg-desktop: var(--text-lg-desktop);
-  --font-size-xl-desktop: var(--text-xl-desktop);
-  --font-size-2xl-desktop: var(--text-2xl-desktop);
-  --font-size-3xl-desktop: var(--text-3xl-desktop);
-  --font-size-4xl-desktop: var(--text-4xl-desktop);
-  --font-size-5xl-desktop: var(--text-5xl-desktop);
-
-  /* Font Weights */
-  --font-weight-normal: var(--font-normal);
-  --font-weight-medium: var(--font-medium);
-  --font-weight-semibold: var(--font-semibold);
-  --font-weight-bold: var(--font-bold);
-
-  /* Line Heights */
-  --line-height-tight: var(--leading-tight);
-  --line-height-normal: var(--leading-normal);
-  --line-height-relaxed: var(--leading-relaxed);
-
-  /* Letter Spacing */
-  --letter-spacing-tight: var(--tracking-tight);
-  --letter-spacing-normal: var(--tracking-normal);
-  --letter-spacing-wide: var(--tracking-wide);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Breakpoints */
+  --breakpoint-sm: 375px;
 }
 
 @layer base {
   body {
     background: var(--background);
-    color: var(--foreground);
-    font-family: Arial, Helvetica, sans-serif;
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-weight: var(--font-normal);
   }
 
   button:not(:disabled),
@@ -232,20 +109,12 @@
     height: 100%;
   }
 
-  a {
-    color: inherit;
-  }
-
   iframe {
     height: inherit;
   }
 
   [disabled] {
     pointer-events: none;
-  }
-
-  [contenteditable] {
-    user-select: text;
   }
 
   svg {
