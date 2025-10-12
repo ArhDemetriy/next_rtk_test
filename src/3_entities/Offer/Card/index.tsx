@@ -3,7 +3,7 @@
 import clsx from 'clsx';
 import { useEffect, useState } from 'react';
 
-import { getPromoEndTime } from '@/4_shared/utils';
+import { getPromoEndTime } from '@/4_shared/utils/promoTimer';
 
 /** Составной ID тарифа */
 export interface TariffId {
@@ -14,8 +14,6 @@ export interface TariffId {
 }
 
 const PROMO_END_ANIMATION_TIME = 1000;
-
-const FRAME_LENGTH = 10;
 
 export function OfferCard({
   type,

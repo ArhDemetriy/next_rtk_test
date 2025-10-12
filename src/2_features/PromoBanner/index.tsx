@@ -3,7 +3,7 @@
 import clsx from 'clsx';
 import { useEffect, useState } from 'react';
 
-import { getPromoEndTime } from '@/4_shared/utils';
+import { getPromoEndTime } from '@/4_shared/utils/promoTimer';
 
 export default function PromoBanner() {
   const [time, setTime] = useState(getRemainingTime(0));

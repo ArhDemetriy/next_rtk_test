@@ -11,6 +11,7 @@ export function getPromoEndTime() {
     if (typeof window === 'undefined') return;
     if (typeof localStorage?.getItem !== 'function') return;
   } catch (error) {
+    console.error('getPromoEndTime', error);
     return;
   }
 
