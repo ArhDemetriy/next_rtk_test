@@ -30,7 +30,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: PropsWithChildren) {
   return (
     <html lang="ru" className={`${montserratSans.variable} ${ralewaySerif.variable} antialiased`}>
-      <StoreProvider>{children}</StoreProvider>
+      <body className="flex w-full flex-col items-center">
+        <StoreProvider>{children}</StoreProvider>
+      </body>
     </html>
   );
 }
